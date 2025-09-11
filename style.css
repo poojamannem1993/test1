@@ -1,0 +1,65 @@
+/* This is a CSS comment */
+
+/* Body styles */
+body {
+  font-family: Arial, sans-serif; /* Sets the default font */
+  background-color: #f0f0f0; /* Sets a light gray background */
+  color: #333; /* Sets the default text color to dark gray */
+  margin: 20px; /* Adds a 20px margin around the body */
+}
+
+/* Header styles */
+h1 {
+  color: #007bff; /* Sets the heading color to blue */
+  text-align: center; /* Centers the heading text */
+  margin-bottom: 20px; /* Adds space below the heading */
+}
+
+/* Paragraph styles */
+p {
+  line-height: 1.6; /* Increases line spacing for readability */
+  margin-bottom: 15px; /* Adds space below paragraphs */
+}
+
+/* Link styles */
+a {
+  color: #28a745; /* Sets link color to green */
+  text-decoration: none; /* Removes the default underline */
+}
+
+a:hover {
+  text-decoration: underline; /* Adds underline on hover */
+}
+
+/* Class selector example */
+.container {
+  max-width: 960px; /* Sets a maximum width for content */
+  margin: 0 auto; /* Centers the container horizontally */
+  background-color: #fff; /* White background for the container */
+  padding: 20px; /* Adds padding inside the container */
+  border-radius: 8px; /* Rounds the corners */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
+
+/* ID selector example */
+#main-navigation {
+  background-color: #343a40; /* Dark background for navigation */
+  padding: 10px 0; /* Vertical padding for navigation */
+  text-align: center; /* Centers navigation items */
+}
+
+#main-navigation ul {
+  list-style: none; /* Removes bullet points from list */
+  padding: 0;
+  margin: 0;
+}
+
+#main-navigation li {
+  display: inline-block; /* Displays list items horizontally */
+  margin: 0 15px; /* Adds horizontal spacing between items */
+}
+
+#main-navigation a {
+  color: #fff; /* White text for navigation links */
+  font-weight: bold; /* Makes navigation links bold */
+}
